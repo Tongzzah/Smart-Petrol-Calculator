@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Custom Premium Theme Colors -->
+    <color name="md_theme_primary">#006494</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_secondary">#13293D</color>
+    <color name="md_theme_surface">#F4F9FA</color>
+    <color name="md_theme_card">#FFFFFF</color>
+    <color name="md_theme_accent">#1B98E0</color>
+    <color name="text_main">#212121</color>
+    <color name="text_subtitle">#757575</color>
+</resources>
