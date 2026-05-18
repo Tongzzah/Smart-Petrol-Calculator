@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Smart Petrol</string>
-    <string name="title_home">Petrol Calculator</string>
+    <string name="title_home">Smart Petrol Calculator</string>
     <string name="title_about">About</string>
 
     <string name="menu_home">Home</string>
@@ -11,5 +11,5 @@
     <string name="author_matric">Matric No: 2025159653</string>
     <string name="author_course">Course: CS2515A</string>
     <string name="copyright">© 2024 Smart Petrol App. All Rights Reserved.</string>
-    <string name="github_link">https://github.com/yourusername/smartpetrol</string>
+    <string name="github_link">https://github.com/Tongzzah/Smart-Petrol-Calculator</string>
 </resources>

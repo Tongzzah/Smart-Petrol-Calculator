@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.example.smartpetrol"> <!-- Update your package name -->
+    package="com.example.smartpetrol"> <!-- Make sure this is your package name -->
 
     <application
         android:allowBackup="true"
@@ -9,10 +9,10 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
-        <!-- Using NoActionBar because we built our own custom Toolbar -->
 
+        <!-- 1. The Splash Screen is now the MAIN Launcher -->
         <activity
-            android:name=".MainActivity"
+            android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -20,11 +20,14 @@
             </intent-filter>
         </activity>
 
-        <!-- Declare the About Activity -->
+        <!-- 2. MainActivity is no longer the launcher -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
         <activity
             android:name=".AboutActivity"
             android:exported="false" />
 
     </application>
-
 </manifest>
